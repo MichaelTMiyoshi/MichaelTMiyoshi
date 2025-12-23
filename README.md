@@ -52,6 +52,7 @@ Note:  I have not quite made the jump to VS Code.  So I have both Visual Studio 
 
 * [Download VS Code](https://code.visualstudio.com/download)  Note: There are little buttons next to descriptive words.  If you would like to install VS Code for everybody on your computer, use the system installer (Windows) for your OS.  If you just want to install it for yourself on your own user profile, you can just hit the proper OS button.
 * Set up the VS Code [Profile](https://gist.github.com/MichaelTMiyoshi/98b5f40cd67b28152b80e2c80684f8dc)
+* The readme file of the repository at this [link](https://github.com/MichaelTMiyoshi/VSCodeConsoleApps) gives instructions on how to use Git and GitHub in Visual Studio Code.  The repository also gives you some example console application code that might be useful. 
 
 If you are a Game and App Development student, follow the above directions if you are using Unity.
 
