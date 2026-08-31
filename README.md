@@ -21,7 +21,7 @@ Students, parents, and educators who are interested in what is happening in my c
 
 * [Introduction to Computer Programming](https://github.com/MichaelTMiyoshi/LearningWithMiyoshi/blob/main/GameAndAppDev/ProgSyllabus.md)
 * [Game & App Development](https://github.com/MichaelTMiyoshi/LearningWithMiyoshi/blob/main/GameAndAppDev/ProgSyllabus.md)
-* [AP Computer Science](https://github.com/MichaelTMiyoshi/LearningWithMiyoshi/blob/main/AP_ComputerScience/APCSSyllabus.md)
+* [AP Computer Science](https://github.com/MichaelTMiyoshi/LearningWithMiyoshi/blob/main/AP_ComputerScience/2027APCSSyllabus.pdf)
 * [Architectural & Engineering Design (all levels)](https://github.com/MichaelTMiyoshi/LearningWithMiyoshi/blob/main/ArchAndEngrDes/ENGRSyllabus.md)
 
 ### Artificial Intelligence (AI)
