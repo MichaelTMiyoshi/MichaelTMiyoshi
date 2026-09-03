@@ -19,8 +19,8 @@ By the way, part of the reason I created this page at the top of my repository i
 
 Students, parents, and educators who are interested in what is happening in my classes can check out the syllabi for the different classes I teach.  The links are to the readable (from the web) files.  There are Microsoft Word files available for download as well.
 
-* [Introduction to Computer Programming](https://github.com/MichaelTMiyoshi/LearningWithMiyoshi/blob/main/GameAndAppDev/ProgSyllabus.md)
-* [Game & App Development](https://github.com/MichaelTMiyoshi/LearningWithMiyoshi/blob/main/GameAndAppDev/ProgSyllabus.md)
+* [Introduction to Computer Programming](https://github.com/MichaelTMiyoshi/LearningWithMiyoshi/blob/main/GameAndAppDev/2027ProgrammingSyllabus.pdf)
+* [Game & App Development](https://github.com/MichaelTMiyoshi/LearningWithMiyoshi/blob/main/GameAndAppDev/2027ProgrammingSyllabus.pdf)
 * [AP Computer Science](https://github.com/MichaelTMiyoshi/LearningWithMiyoshi/blob/main/AP_ComputerScience/2027APCSSyllabus.pdf)
 * [Architectural & Engineering Design (all levels)](https://github.com/MichaelTMiyoshi/LearningWithMiyoshi/blob/main/ArchAndEngrDes/ENGRSyllabus.md)
 
